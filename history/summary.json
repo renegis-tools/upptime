@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.renegis.cz.ico",
     "slug": "renegis",
     "status": "down",
-    "uptime": "70.67%",
+    "uptime": "70.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 661,
-    "timeDay": 701,
+    "time": 662,
+    "timeDay": 0,
     "timeWeek": 614,
-    "timeMonth": 592,
+    "timeMonth": 596,
     "timeYear": 580,
     "dailyMinutesDown": {
-      "2026-12-16": 687,
+      "2026-12-17": 316,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -379,8 +380,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -389,20 +389,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/office.roubicek.net.ico",
     "slug": "office",
     "status": "down",
-    "uptime": "99.02%",
-    "uptimeDay": "93.20%",
-    "uptimeWeek": "99.03%",
-    "uptimeMonth": "99.78%",
-    "uptimeYear": "99.82%",
+    "uptime": "98.98%",
+    "uptimeDay": "18.95%",
+    "uptimeWeek": "88.42%",
+    "uptimeMonth": "97.34%",
+    "uptimeYear": "99.62%",
     "time": 707,
-    "timeDay": 591,
+    "timeDay": 0,
     "timeWeek": 663,
-    "timeMonth": 683,
+    "timeMonth": 686,
     "timeYear": 693,
     "dailyMinutesDown": {
       "2026-02-23": 429,
       "2026-03-19": 409,
-      "2026-12-16": 98
+      "2026-12-17": 316,
+      "2026-12-16": 851
     }
   },
   {
@@ -411,18 +412,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.roubicek.net.ico",
     "slug": "roubicek-net",
     "status": "down",
-    "uptime": "70.18%",
+    "uptime": "70.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 555,
-    "timeDay": 408,
+    "time": 556,
+    "timeDay": 0,
     "timeWeek": 517,
-    "timeMonth": 527,
+    "timeMonth": 530,
     "timeYear": 514,
     "dailyMinutesDown": {
-      "2026-12-16": 687,
+      "2026-12-17": 317,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -785,8 +787,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   }
 ]
