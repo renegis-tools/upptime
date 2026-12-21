@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.renegis.cz.ico",
     "slug": "renegis",
     "status": "down",
-    "uptime": "70.52%",
+    "uptime": "70.48%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 662,
-    "timeDay": 639,
-    "timeWeek": 579,
-    "timeMonth": 600,
+    "timeDay": 488,
+    "timeWeek": 541,
+    "timeMonth": 594,
     "timeYear": 581,
     "dailyMinutesDown": {
-      "2026-12-20": 263,
+      "2026-12-21": 291,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -379,8 +380,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "94.95%",
     "uptimeYear": "99.42%",
     "time": 707,
-    "timeDay": 744,
-    "timeWeek": 673,
-    "timeMonth": 692,
+    "timeDay": 599,
+    "timeWeek": 642,
+    "timeMonth": 682,
     "timeYear": 693,
     "dailyMinutesDown": {
       "2026-02-23": 429,
@@ -412,18 +412,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.roubicek.net.ico",
     "slug": "roubicek-net",
     "status": "down",
-    "uptime": "70.03%",
+    "uptime": "69.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 555,
-    "timeDay": 521,
-    "timeWeek": 478,
-    "timeMonth": 531,
-    "timeYear": 515,
+    "timeDay": 442,
+    "timeWeek": 451,
+    "timeMonth": 521,
+    "timeYear": 516,
     "dailyMinutesDown": {
-      "2026-12-20": 263,
+      "2026-12-21": 291,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -786,8 +787,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   }
 ]
