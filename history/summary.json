@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.renegis.cz.ico",
     "slug": "renegis",
     "status": "down",
-    "uptime": "70.20%",
+    "uptime": "70.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 659,
-    "timeDay": 405,
-    "timeWeek": 446,
-    "timeMonth": 543,
-    "timeYear": 579,
+    "timeDay": 503,
+    "timeWeek": 442,
+    "timeMonth": 546,
+    "timeYear": 578,
     "dailyMinutesDown": {
-      "2026-12-28": 335,
+      "2026-12-29": 395,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -379,8 +380,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -395,10 +395,10 @@
     "uptimeMonth": "94.95%",
     "uptimeYear": "99.42%",
     "time": 707,
-    "timeDay": 594,
-    "timeWeek": 719,
-    "timeMonth": 683,
-    "timeYear": 694,
+    "timeDay": 695,
+    "timeWeek": 733,
+    "timeMonth": 684,
+    "timeYear": 693,
     "dailyMinutesDown": {
       "2026-02-23": 429,
       "2026-03-19": 409,
@@ -412,18 +412,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.roubicek.net.ico",
     "slug": "roubicek-net",
     "status": "down",
-    "uptime": "69.71%",
+    "uptime": "69.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 554,
-    "timeDay": 345,
-    "timeWeek": 376,
-    "timeMonth": 464,
-    "timeYear": 513,
+    "timeDay": 507,
+    "timeWeek": 386,
+    "timeMonth": 467,
+    "timeYear": 514,
     "dailyMinutesDown": {
-      "2026-12-28": 335,
+      "2026-12-29": 395,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -786,8 +787,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   }
 ]
