@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.renegis.cz.ico",
     "slug": "renegis",
     "status": "down",
-    "uptime": "70.08%",
+    "uptime": "70.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 659,
-    "timeDay": 519,
-    "timeWeek": 452,
-    "timeMonth": 534,
+    "timeDay": 410,
+    "timeWeek": 441,
+    "timeMonth": 530,
     "timeYear": 578,
     "dailyMinutesDown": {
-      "2026-12-31": 342,
+      "2027-01-01": 361,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -379,8 +380,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -394,11 +394,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "94.95%",
     "uptimeYear": "99.42%",
-    "time": 707,
-    "timeDay": 743,
-    "timeWeek": 758,
-    "timeMonth": 683,
-    "timeYear": 693,
+    "time": 706,
+    "timeDay": 607,
+    "timeWeek": 744,
+    "timeMonth": 681,
+    "timeYear": 692,
     "dailyMinutesDown": {
       "2026-02-23": 429,
       "2026-03-19": 409,
@@ -412,18 +412,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.roubicek.net.ico",
     "slug": "roubicek-net",
     "status": "down",
-    "uptime": "69.60%",
+    "uptime": "69.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 553,
-    "timeDay": 521,
-    "timeWeek": 401,
-    "timeMonth": 462,
-    "timeYear": 514,
+    "timeDay": 320,
+    "timeWeek": 389,
+    "timeMonth": 457,
+    "timeYear": 513,
     "dailyMinutesDown": {
-      "2026-12-31": 342,
+      "2027-01-01": 361,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -786,8 +787,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
